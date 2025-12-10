@@ -1,0 +1,28 @@
+﻿@page
+@model WebApp.Pages.Auth.AuthorizationModel
+@{
+	ViewData["Title"] = "Авторизация";
+}
+
+<div class="row justify-content-center m-3">
+	<div class="col-6">
+		<div class="card cardBoxShadow">
+
+			<div class="card-header text-center">
+				<h1>Авторизация</h1>
+			</div>
+
+			<div class="card-body text-center">
+				<h4 class="cardTextLeftFloating">Почта: <input type="text" class="form-control" id="firstName" placeholder="Почта, привязанная к аккаунту" maxlength="50" /></h4>
+				<h4 class="cardTextLeftFloating">Пароль: <input type="password" class="form-control" id="password" placeholder="Сложный?" maxlength="50" /></h4>
+				<label>Нет аккаунта? <a asp-page="Register" class="text-center">Пройти регистрацию</a></label>
+				<label>Забыли пароль? <a href="#" class="text-center">Восстановить пароль</a></label>
+			</div>
+
+			<div class="card-footer text-center">
+				<a href="#" class="btn btn-success m-1">Войти</a>
+			</div>
+
+		</div>
+	</div>
+</div>
